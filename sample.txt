@@ -1,0 +1,3 @@
+An operating system is an operating system that manages system resources.
+Threads allow programs to run threads concurrently.
+Concurrency can improve system performance and system responsiveness.
